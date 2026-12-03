@@ -1,0 +1,304 @@
+{
+  "images": {
+    "elanluxuria-dining-breakfast-01": {
+      "w": 1170,
+      "h": 1090,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#967957"
+    },
+    "elanluxuria-dining-dinner-01": {
+      "w": 2160,
+      "h": 2700,
+      "widths": [
+        640,
+        1080,
+        1600
+      ],
+      "fallbackWidth": 1080,
+      "color": "#674727"
+    },
+    "elanluxuria-dining-lunch-01": {
+      "w": 1170,
+      "h": 1090,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#876246"
+    },
+    "elanluxuria-experience-candlelight-dinner": {
+      "w": 1170,
+      "h": 1560,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#251004"
+    },
+    "elanluxuria-experience-crocodile": {
+      "w": 1170,
+      "h": 1463,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#453a20"
+    },
+    "elanluxuria-experience-evening-safari": {
+      "w": 1170,
+      "h": 1090,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#6c5430"
+    },
+    "elanluxuria-experience-folk": {
+      "w": 1170,
+      "h": 1560,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#8a6d48"
+    },
+    "elanluxuria-experience-leopard": {
+      "w": 1080,
+      "h": 1350,
+      "widths": [
+        640,
+        1080
+      ],
+      "fallbackWidth": 1080,
+      "color": "#636150"
+    },
+    "elanluxuria-experience-morning-safari": {
+      "w": 1170,
+      "h": 1090,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#b99f82"
+    },
+    "elanluxuria-experience-private-pool": {
+      "w": 1170,
+      "h": 1090,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#897860"
+    },
+    "elanluxuria-experience-village": {
+      "w": 851,
+      "h": 1121,
+      "widths": [
+        640,
+        851
+      ],
+      "fallbackWidth": 851,
+      "color": "#b49d70"
+    },
+    "elanluxuria-intro-02": {
+      "w": 1170,
+      "h": 973,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#806f51"
+    },
+    "elanluxuria-property-01": {
+      "w": 1080,
+      "h": 999,
+      "widths": [
+        640,
+        1080
+      ],
+      "fallbackWidth": 1080,
+      "color": "#81755a"
+    },
+    "elanluxuria-property-02": {
+      "w": 1170,
+      "h": 798,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#90795c"
+    },
+    "elanluxuria-property-03": {
+      "w": 2700,
+      "h": 3375,
+      "widths": [
+        640,
+        1080,
+        1600
+      ],
+      "fallbackWidth": 1080,
+      "color": "#7a7157"
+    },
+    "elanluxuria-property-04": {
+      "w": 1170,
+      "h": 798,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#645944"
+    },
+    "elanluxuria-property-05": {
+      "w": 1170,
+      "h": 1462,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#583c24"
+    },
+    "elanluxuria-property-06": {
+      "w": 1170,
+      "h": 1457,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#927d62"
+    },
+    "elanluxuria-property-07": {
+      "w": 1350,
+      "h": 1687,
+      "widths": [
+        640,
+        1080,
+        1350
+      ],
+      "fallbackWidth": 1080,
+      "color": "#7b6453"
+    },
+    "elanluxuria-property-08": {
+      "w": 1170,
+      "h": 1463,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#867770"
+    },
+    "elanluxuria-property-09": {
+      "w": 1170,
+      "h": 1560,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#3c2517"
+    },
+    "elanluxuria-property-10": {
+      "w": 1170,
+      "h": 1462,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#a4926b"
+    },
+    "elanluxuria-room-01": {
+      "w": 1170,
+      "h": 1463,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#968976"
+    },
+    "elanluxuria-room-02": {
+      "w": 1170,
+      "h": 798,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#585343"
+    },
+    "elanluxuria-room-03": {
+      "w": 1170,
+      "h": 798,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#675d49"
+    },
+    "elanluxuria-room-04": {
+      "w": 560,
+      "h": 383,
+      "widths": [
+        560
+      ],
+      "fallbackWidth": 560,
+      "color": "#7d6b59"
+    },
+    "elanluxuria-room-05": {
+      "w": 1170,
+      "h": 1236,
+      "widths": [
+        640,
+        1080,
+        1170
+      ],
+      "fallbackWidth": 1080,
+      "color": "#85acc1"
+    }
+  },
+  "logo": {
+    "w": 797,
+    "h": 639
+  },
+  "mark": {
+    "w": 504,
+    "h": 199
+  }
+}
